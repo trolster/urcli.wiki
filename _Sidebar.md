@@ -1,3 +1,3 @@
 1. [Quickstart](https://github.com/trolster/urcli/wiki/Quickstart)
-+ Commands
+1. Commands
     + [assign](https://github.com/trolster/urcli/wiki/assign)
