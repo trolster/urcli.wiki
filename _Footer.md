@@ -1,0 +1,1 @@
+[MIT licensed](https://github.com/trolster/urcli/blob/master/LICENSE)
