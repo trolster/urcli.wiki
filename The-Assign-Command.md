@@ -1,4 +1,4 @@
-# Documentation for the `assign` command
+## Documentation for the `assign` command
 
 The `assign` command uses the [Reviews API](https://review.udacity.com/api-doc/index.html) to create or update a submission_request object on Udacity's servers. This object is what is keeping you in project queues. If you get a submission assigned the object is deleted on the server, and the `assign` script takes care of creating a new one.
 
@@ -17,7 +17,7 @@ The `assign` command uses the [Reviews API](https://review.udacity.com/api-doc/i
 1. [How the Queue System Works](#how-the-queue-system-works)
 1. [FAQ](#faq)
 
-## The Basic Assign Command
+### The Basic Assign Command
 
  Ex.:
 - `urcli assign 145`, places you in the queue for project 145.
@@ -46,7 +46,7 @@ You can update your submission request instead of deleting it and creating a new
 
 For instance, if you had previously run the command `urcli assign 145 144` and later wanted to change that to just 145, but _without_ leaving the queue for 145, you exit the script using `ESC` and run the command `urcli assign 145`. This will change the current submission_request object to only queue up for project 145, and will immediately remove you from the queue for project 144.
 
-## Notifications
+### Notifications
 
 #### Assignment Notifications
 
@@ -76,13 +76,13 @@ Ex.: `urcli assign all --push`
 
 Once you get a submission assigned you'll get a notification on all active devices with PushBullet installed.
 
-## Configure the Assign Command
+### Configure the Assign Command
 
 You can configure the Assign command in two ways:
 1. Run the command and once the UI has initiated, press `o` to get the options menu. This menu will allow you to change the UI while the command is running, but will not change the default settings for the UI.
 2. Run `urcli assign config` and go through the menu options. Changes here will set the default values for the UI as well as allow you to chose a default set of projects to start the assign command with. You will also be able to associate scripts with particular projects, allowing you to run scripts whenever you open a review from the UI. See below for more.
 
-## Running Scripts When Opening a Review
+### Running Scripts When Opening a Review
 
 The script will try to open any file you associate with any particular project, whenever you open a review of that type through the UI. But the idea is that you create a shell script, which allows you to run anything you want on the assigned project.
 
@@ -124,14 +124,14 @@ echo 'Im done yo'
 
 Using a shell script with the assign command, allows for a cross-platform way to run anything when you open a review.
 
-## Running Assign on a Server
+### Running Assign on a Server
 
 GBRA!!!
 
-## How the Queue System Works
+### How the Queue System Works
 
 GBRA!!!
 
 You can find the Reviews API documentation here: https://review.udacity.com/api-doc/index.html
 
-## FAQ
+### FAQ
