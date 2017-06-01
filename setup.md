@@ -1,1 +1,5 @@
 ## Documentation for the `setup` Command
+
+You only have to run this command when you first install urcli: `urcli setup`. Once prompted, you should supply it with a brand new token which you can find in the [Reviewer Dashboard](https://review.udacity.com/#!/submissions/dashboard) (see [Quickstart](#quickstart)).
+
+It then goes and gets your certifications from Udacity, using your token. Then it asks you to select which languages you are certified for, since there is no way to get this information from the API. So for instance, if you are certified for US english and brazilian portuguese, you will select both, `en-us` and `pt-br` (you navigate the list using the up and down arrow keys, and select by pressing spacebar). Lastly, it asks you if you want to use PushBullet for push notifications. If you don't know what this is or don't plan to use it, just say no. Otherwise you will be promted to enter your PushBullet access token, which you can get from your [pushbullet.com account page](https://www.pushbullet.com/#settings/account).
