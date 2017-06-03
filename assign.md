@@ -1,5 +1,7 @@
 ## Documentation for the `assign` command
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/aFkHO"><a href="//imgur.com/aFkHO"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 The `assign` command uses the [Reviews API](https://review.udacity.com/api-doc/index.html) to create or update a submission_request object on Udacity's servers. This object is what is keeping you in project queues. If you get a submission assigned the object is deleted on the server, and the `assign` script takes care of creating a new one.
 
 1. [Basic assign command](#the-basic-assign-command)
