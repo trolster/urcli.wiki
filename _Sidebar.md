@@ -5,3 +5,4 @@
     + [token](https://github.com/trolster/urcli/wiki/token)
     + [revenue](https://github.com/trolster/urcli/wiki/revenue)
     + [certs](https://github.com/trolster/urcli/wiki/certs)
+1. [FAQ](https://github.com/trolster/urcli/wiki/faq)
