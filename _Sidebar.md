@@ -6,5 +6,4 @@
     + [revenue](https://github.com/trolster/urcli/wiki/revenue)
     + [certs](https://github.com/trolster/urcli/wiki/certs)
 1. [Community Guides](https://github.com/trolster/urcli/wiki/Community_Guides)
-    + [Running `urcli` on a Digital Ocean server](https://github.com/trolster/urcli/wiki/do_server)
 1. [FAQ](https://github.com/trolster/urcli/wiki/faq)
