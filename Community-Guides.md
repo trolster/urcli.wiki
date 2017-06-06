@@ -1,5 +1,3 @@
-# Community Guides
-
 This space is dedicated for users that want to share how they use `urcli` to maximize his/her productivity. 
 
 ## Running `urcli` in a Digital Ocean server
