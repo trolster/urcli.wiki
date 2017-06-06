@@ -5,5 +5,5 @@
     + [token](https://github.com/trolster/urcli/wiki/token)
     + [revenue](https://github.com/trolster/urcli/wiki/revenue)
     + [certs](https://github.com/trolster/urcli/wiki/certs)
-1. [Community Guides](https://github.com/trolster/urcli/wiki/Community_Guides)
+1. [Community Guides](https://github.com/trolster/urcli/wiki/Community-Guides)
 1. [FAQ](https://github.com/trolster/urcli/wiki/faq)
