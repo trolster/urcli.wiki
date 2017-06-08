@@ -18,6 +18,6 @@ If you haven't had any Internet connectivity problems, it's probably worth it to
 
 ## `urcli` is untested and unofficial. Why doesn't Udacity have an official program for reviewers to use?
 
-`urcli` is definitely not untested. It runs on all platforms largely without issue. But it's true that it's not an official program and that Udacity has no hand in how it's made or where it's going. If it's you complaint that Udacity should be making an official program themselves, you really need to take it up with Udacity.
+`urcli` is definitely not untested. It runs on all platforms largely without issue. But it's true that it's not an official program and that Udacity has no hand in how it's made or where it's going. If it's your complaint that Udacity should be making an official program themselves, you should take it up with Udacity.
 
 That being said, we agree! Udacity should make an awesome official app that works as well or better than `urcli`. It was never the intention of `urcli` to become the de facto official program for reviewers, it just kind of happened.
