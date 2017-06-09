@@ -124,6 +124,4 @@ echo 'Im done yo'
 
 Using a shell script with the assign command, allows for a cross-platform way to run anything when you open a review.
 
-You can find the Reviews API documentation here: https://review.udacity.com/api-doc/index.html
-
-### FAQ
+You can find the Reviews API documentation here: https://review.udacity.com/api-doc/index.html.
