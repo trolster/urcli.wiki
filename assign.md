@@ -12,6 +12,7 @@ The `assign` command uses the [Reviews API](https://review.udacity.com/api-doc/i
     - [Terminal Information](#terminal-information)
     - [Pushbullet Notifications](#pushbullet-notifications)
 1. [Configure the Assign Command](#configure-the-assign-command)
+1. [Debugging Assign](#debugging-assign)
 1. [Running Scripts When Opening a Review](#running-scripts-when-opening-a-review)
 1. [Running Assign on a Server](#running-assign-on-a-server)
 1. [How the Queue System Works](#how-the-queue-system-works)
@@ -81,6 +82,10 @@ Once you get a submission assigned you'll get a notification on all active devic
 You can configure the Assign command in two ways:
 1. Run the command and once the UI has initiated, press `o` to get the options menu. This menu will allow you to change the UI while the command is running, but will not change the default settings for the UI.
 2. Run `urcli assign config` and go through the menu options. Changes here will set the default values for the UI as well as allow you to chose a default set of projects to start the assign command with. You will also be able to associate scripts with particular projects, allowing you to run scripts whenever you open a review from the UI. See below for more.
+
+### Debugging Assign
+
+You can get some debugging information displayed by using the `--verbose` flag, or pressing the `o` key (for options) and selecting "Show debugging information".
 
 ### Running Scripts When Opening a Review
 
