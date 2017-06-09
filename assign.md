@@ -14,9 +14,6 @@ The `assign` command uses the [Reviews API](https://review.udacity.com/api-doc/i
 1. [Configure the Assign Command](#configure-the-assign-command)
 1. [Debugging Assign](#debugging-assign)
 1. [Running Scripts When Opening a Review](#running-scripts-when-opening-a-review)
-1. [Running Assign on a Server](#running-assign-on-a-server)
-1. [How the Queue System Works](#how-the-queue-system-works)
-1. [FAQ](#faq)
 
 ### The Basic Assign Command
 
