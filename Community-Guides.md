@@ -3,7 +3,7 @@ This space is dedicated for users that want to share how they use `urcli` to max
 ---
 ### [Running `urcli` on a Digital Ocean server](https://github.com/trolster/urcli/wiki/Running-urcli-on-a-Digital-Ocean-server)
 
-A cloud server is extremely useful if:
+A cloud server is useful if:
 * you have issues with your internet connection or with your energy provider.
 * you are always on the move.
 
