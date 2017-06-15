@@ -2,9 +2,9 @@ Disclaimer: The people who create and maintain `urcli` don't work for Udacity an
 
 ## How does the queue system work?
 
-First of all, there is not one queue but a queue for each project type. And every time you get a review assigned, you get kicked out of _all_ queues you were in. This important to understand. You do _not_ keep you place in other queues when you get a submission assigned, you get kicked from all queues.
+First of all, there is not one queue but a queue for each project type. And every time you get a review assigned, you get kicked out of _all_ queues you were in. This important to understand. You do _not_ keep your place in other queues when you get a submission assigned, you get kicked from all queues.
 
-So the main objective of scripts like `urcli` is to automate the process of getting back into the queues once you've got a submission assigned. And if your position doesn't change after an assignment, it's because you were last in the queue already (or, in the case where you keep first place, you are the only one in the queue).
+So the main objective of scripts like `urcli` is to automate the process of getting back into the queues, once you are assigned a submission. And if your position doesn't change after an assignment, it's because you were last in the queue already (or, in the case where you keep first place, you are the only one in the queue).
 
 The other important thing that `urcli` does is keep you in the queue once you are there. If your request for submissions isn't updated it gets deleted after an hour. So `urcli` will refresh your request for you every 5 minutes, so you don't get kicked out of the queues you are in. `urcli` keeps your request refreshed for as long as it runs.
 
