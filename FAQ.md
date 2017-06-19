@@ -10,7 +10,7 @@ The other important thing that `urcli` does is keep you in the queue once you ar
 
 ## I got kicked back in the queue without getting a submission assigned! What gives?
 
-`urcli` doesn't tamper with the queue information. In other words, the information you see is what is returned from the API. So if you get bumped back in the queue, without receiving a submission, it could be caused by one of two things:
+`urcli` doesn't tamper with the queue information. In other words, the information you see is what is returned from the API. So if you get bumped back in the queue, without receiving a submission, it could be caused by a few different things:
 1. You lost your internet connection for more than 55 minutes and it caused `urcli` to be unable to refresh your request.
 2. The API has a bug..
 3. If you are on windows and using cmd.exe, you may want to switch to [GitBash](https://git-for-windows.github.io/), since when using cmd.exe something called "selection mode" can freeze the terminal, and cause your submission request to not get refreshed.
