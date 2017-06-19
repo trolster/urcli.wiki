@@ -12,9 +12,10 @@ The other important thing that `urcli` does is keep you in the queue once you ar
 
 `urcli` doesn't tamper with the queue information. In other words, the information you see is what is returned from the API. So if you get bumped back in the queue, without receiving a submission, it could be caused by one of two things:
 1. You lost your internet connection for more than 55 minutes and it caused `urcli` to be unable to refresh your request.
-2. The API has a bug or someone at Udacity is messing with the queue positions..
+2. The API has a bug..
+3. If you are on windows and using cmd.exe, you may want to switch to [GitBash](https://git-for-windows.github.io/), since when using cmd.exe something called "selection mode" can freeze the terminal, and cause your submission request to not get refreshed.
 
-If you haven't had any Internet connectivity problems, it's probably worth it to report it as a bug.
+If you haven't had any Internet connectivity problems, it's probably worth it to report it as a bug. You can use the keyboard shortcut "o" (for "options") to get to the UI options screen. There you can select "Show debugging information", which, among other things, will show you the ids of your recent submission requests. Make sure to include those ids in your report to Udacity.
 
 ## `urcli` is untested and unofficial. Why doesn't Udacity have an official program for reviewers to use?
 
