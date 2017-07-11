@@ -1,5 +1,6 @@
 1. [Quickstart](https://github.com/trolster/urcli/wiki/Quickstart)
 1. [Upgrade](https://github.com/trolster/urcli/wiki/Upgrade)
+1. [Upgrade](https://github.com/trolster/urcli/wiki/Executables)
 1. [Commands](https://github.com/trolster/urcli/wiki/Commands)
     + [setup](https://github.com/trolster/urcli/wiki/setup)
     + [assign](https://github.com/trolster/urcli/wiki/assign)
