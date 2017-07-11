@@ -1,6 +1,3 @@
-
-## Executables
-
 If you don't know how to use Node and npm, you can use the [executables](https://github.com/trolster/urcli/tree/master/executables) instead. The executables do not have any requirements beyond the terminal (they do not require Node or npm). The only difference in terms of usage is that you have to write the name of the executable rather than "urcli". So the `assign` command on a mac would look like this in the terminal:
 
 ```
