@@ -19,6 +19,6 @@ To get really specific you can use the options `--from` and `--to`. After the fl
 
 Example: `urcli revenue --from 2017-01 --to 2017-05-26`, will generate an earnings report for the year 2017 up to (but not including) May 26th.
 
-### `Average Turnaround Time`
+### Average Turnaround Time
 
 Turnaround time for a review is the time period from when the review was assigned up to when you submit it. `Average Turnaround Time` is the average for all reviews that you have done for that particular project. Faster turnaround times are better, and Udacity asks that you attempt to keep this below 2 hours.
