@@ -8,5 +8,3 @@ cd path/to/executable
 Basically you are just replacing the text "urcli" with "./urcli-macos" for all your commands. And if you rename the executable to "urcli" the command becomes `./urcli assign all`. So practically no difference.
 
 The executables do not require an install step.
-
-The executables are all version 4.0.12 of urcli as of 2017-07-27.
