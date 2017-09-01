@@ -14,6 +14,7 @@ Save it as `urcli_runner` in your home directory, then run `chmod +x ~/urcli_run
 while :
 do
     urcli assign # or your regular urcli command
+    sleep 60
 done
 ```
 
