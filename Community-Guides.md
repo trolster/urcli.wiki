@@ -12,4 +12,12 @@ A cloud server is useful if:
 
 This is useful if you have a good internet connection on you phone and you are on the move.
 
+
 ---
+### [Automatically Restarting urcli if it Crashes](https://github.com/trolster/urcli/wiki/Automatically-Restarting-urcli-if-it-Crashes)
+
+This is useful if you are getting errors from the API.
+
+---
+
+
