@@ -21,3 +21,21 @@ done
 To run the script, use the command `~/urcli_runner`.
 
 To exit the script, use your normal urcli exit keyboard shortcuts, and then press CTRL-C to exit the `urcli_runner` script.
+
+- ### Windows Systems
+
+Save it as `urcli_runner.bat` in your Desktop (or any other folder that you like!).
+
+```
+:loop
+
+urcli assign # or your regular urcli command
+
+timeout /t 30 /nobreak
+
+goto loop
+```
+
+To run the script, please double-click on `urcli_runner.bat` batch file.
+
+To exit the script, use your normal urcli exit keyboard shortcuts, and then press CTRL-C to exit the `urcli_runner.bat` script.
