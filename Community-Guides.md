@@ -10,7 +10,7 @@ A cloud server is useful if:
 ---
 ### [Running `urcli` on an Android Device](https://github.com/trolster/urcli/wiki/Running-urcli-on-Android-Device)
 
-This is useful if you have a good internet connection on you phone and you are on the move.
+This is useful if you have a good internet connection on your phone and you are on the move.
 
 
 ---
