@@ -10,10 +10,10 @@ This issue has not been fixed yet, so for the time being, you can create a "wrap
 Save it as `urcli_runner` in your home directory, then run `chmod +x ~/urcli_runner` to give it executable permission.
 
 ```shell
-#!/usr/bin/sh
+#!/usr/bin/env sh
 while :
 do
-    urcli assign # or your regular urcli command
+    urcli assign all # or your regular urcli command
     sleep 60
 done
 ```
